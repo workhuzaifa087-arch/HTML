@@ -1,0 +1,270 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* Body */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f5fc;
+    color: #192f50;
+}
+
+
+/* Navigation Bar */
+
+header {
+    background-color: #192f50;
+    padding: 15px 30px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    color: white;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    color: #8daeff;
+}
+
+nav span {
+    background-color: #477bff;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 50%;
+}
+
+
+/* Pricing Heading */
+
+.heading {
+    background-color: #1d416f;
+    color: white;
+    margin: 15px;
+    padding: 35px;
+    border-radius: 8px;
+}
+
+.heading h1 {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.heading p {
+    font-size: 17px;
+}
+
+
+/* Main Content */
+
+main {
+    padding: 20px;
+}
+
+
+/* Pricing Cards */
+
+.pricing {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.price-card {
+    background-color: white;
+    border: 1px solid #d5dced;
+    padding: 30px;
+    border-radius: 10px;
+    width: 33.33%;
+}
+
+.price-card h2 {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.price-card p {
+    color: #52678c;
+    margin-bottom: 20px;
+}
+
+.price-card h1 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.price-card small {
+    font-size: 16px;
+}
+
+.price-card hr {
+    border: 1px solid #d5dced;
+    margin-bottom: 20px;
+}
+
+
+/* Features List */
+
+.price-card ul {
+    list-style: none;
+    margin-bottom: 25px;
+}
+
+.price-card ul li {
+    margin-bottom: 15px;
+    font-size: 15px;
+}
+
+
+/* Pricing Buttons */
+
+.price-card button {
+    width: 100%;
+    padding: 12px;
+    background-color: white;
+    border: 2px solid #192f50;
+    border-radius: 6px;
+    color: #192f50;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.price-card button:hover {
+    background-color: #192f50;
+    color: white;
+}
+
+
+/* Premium Card */
+
+.premium {
+    border: 2px solid #477bff;
+    background-color: #e9efff;
+}
+
+.popular {
+    background-color: #2461c4;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+.premium button {
+    background-color: #192f50;
+    color: white;
+}
+
+
+/* FAQ Section */
+
+.faq {
+    background-color: white;
+    padding: 25px;
+    border: 1px solid #d5dced;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.faq h2 {
+    margin-bottom: 10px;
+}
+
+.faq > p {
+    color: #52678c;
+    margin-bottom: 20px;
+}
+
+
+/* Questions */
+
+.questions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.question {
+    background-color: #f0f3fc;
+    border: 1px solid #d5dced;
+    padding: 12px;
+    border-radius: 6px;
+    width: 48%;
+    display: flex;
+    justify-content: space-between;
+}
+
+
+/* Footer */
+
+footer {
+    background-color: #192f50;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+footer h2 {
+    margin-bottom: 10px;
+}
+
+footer p {
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .pricing {
+        flex-direction: column;
+    }
+
+    .price-card {
+        width: 100%;
+    }
+
+    .questions {
+        flex-direction: column;
+    }
+
+    .question {
+        width: 100%;
+    }
+
+}

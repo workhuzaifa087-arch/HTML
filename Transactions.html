@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOVABANK | Transactions</title>
+    <link rel="stylesheet" href="Transactions.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav>
+            <h2>NOVABANK</h2>
+
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="Transactions.html">Transactions</a></li>
+                <li><a href="card.html">Cards</a></li>
+                <li><a href="pricing.html">Pricing</a></li>
+            </ul>
+
+                <img src="image.png" alt="Profile">
+        </nav>
+    </header>
+
+
+    <!-- Welcome Section -->
+    <section class="welcome">
+        <div>
+            <h2>Welcome Back, Alex!</h2>
+            <p>Here's your recent transactions.</p>
+        </div>
+    </section>
+
+
+    <!-- Main Content -->
+    <main>
+
+        <h1>Transactions</h1>
+        <p>Track your transactions and manage your spending.</p>
+
+
+        <!-- Transaction Summary -->
+        <section class="summary">
+
+            <div class="summary-card">
+                <h3>Total Spending</h3>
+                <h2>₹12,450</h2>
+            </div>
+
+            <div class="summary-card">
+                <h3>Total Received</h3>
+                <h2>₹18,750</h2>
+            </div>
+
+            <div class="summary-card">
+                <h3>Available Balance</h3>
+                <h2>₹32,300</h2>
+            </div>
+
+        </section>
+
+
+        <!-- Filter Section -->
+        <section class="filters">
+
+            <select>
+                <option>All Transactions</option>
+                <option>Sent</option>
+                <option>Received</option>
+            </select>
+
+            <select>
+                <option>Date</option>
+                <option>Today</option>
+                <option>Last 7 Days</option>
+                <option>Last 30 Days</option>
+            </select>
+
+            <select>
+                <option>Transaction Type</option>
+                <option>Payment</option>
+                <option>Credit</option>
+                <option>Transfer</option>
+            </select>
+
+            <button>Search</button>
+
+        </section>
+
+
+        <!-- Transaction Table -->
+        <section class="transaction-table">
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Description</th>
+                        <th>Type</th>
+                        <th>Amount</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Dec 1, 2026</td>
+                        <td>Amazon Shopping</td>
+                        <td>Payment</td>
+                        <td>-₹1,499</td>
+                        <td>Completed</td>
+                    </tr>
+
+                    <tr>
+                        <td>Nov 30, 2026</td>
+                        <td>Salary Credit</td>
+                        <td>Credit</td>
+                        <td>+₹50,000</td>
+                        <td>Completed</td>
+                    </tr>
+
+                    <tr>
+                        <td>Nov 28, 2026</td>
+                        <td>Netflix Subscription</td>
+                        <td>Payment</td>
+                        <td>-₹649</td>
+                        <td>Completed</td>
+                    </tr>
+
+                    <tr>
+                        <td>Nov 27, 2026</td>
+                        <td>Grocery Store</td>
+                        <td>Payment</td>
+                        <td>-₹850</td>
+                        <td>Completed</td>
+                    </tr>
+
+                    <tr>
+                        <td>Nov 25, 2026</td>
+                        <td>Electricity Bill</td>
+                        <td>Payment</td>
+                        <td>-₹2,350</td>
+                        <td>Completed</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+
+        <!-- Pagination -->
+        <section class="pagination">
+
+            <p>Showing 1–5 of 10 transactions</p>
+
+            
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <h2>NOVABANK</h2>
+        <p>Banking built for the future.</p>
+        <p>© 2026 NOVABANK. All rights reserved.</p>
+
+    </footer>
+
+</body>
+
+</html>

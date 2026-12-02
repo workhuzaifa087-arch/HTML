@@ -1,0 +1,283 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* Body */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f5fc;
+    color: #192f50;
+}
+
+
+/* Navigation Bar */
+
+header {
+    background-color: #192f50;
+    padding: 15px 30px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    color: white;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    color: #8daeff;
+}
+
+nav span {
+    background-color: #477bff;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 50%;
+}
+
+
+/* Main Content */
+
+main {
+    padding: 30px;
+}
+
+
+/* Heading */
+
+.heading {
+    margin-bottom: 30px;
+}
+
+.heading h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.heading p {
+    color: #52678c;
+}
+
+
+/* Bank Cards */
+
+.cards {
+    display: flex;
+    gap: 25px;
+    margin-bottom: 35px;
+}
+
+.bank-card {
+    background-color: #192f50;
+    color: white;
+    width: 350px;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+.second-card {
+    background-color: #315a91;
+}
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 40px;
+}
+
+.card-number {
+    font-size: 22px;
+    margin-bottom: 35px;
+    letter-spacing: 2px;
+}
+
+.card-bottom {
+    display: flex;
+    justify-content: space-between;
+}
+
+.card-bottom small {
+    color: #cbd5e8;
+    font-size: 10px;
+}
+
+.card-bottom h4 {
+    margin-top: 5px;
+}
+
+
+/* Card Details */
+
+.details {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.details h2 {
+    margin-bottom: 20px;
+}
+
+.details-box {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.details-box p {
+    color: #71809b;
+    margin-bottom: 8px;
+}
+
+.active {
+    color: green;
+}
+
+
+/* Card Management */
+
+.management {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.management h2 {
+    margin-bottom: 20px;
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.buttons button {
+    padding: 12px 25px;
+    border: none;
+    background-color: #192f50;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.buttons button:hover {
+    background-color: #315a91;
+}
+
+
+/* Recent Transactions */
+
+.recent {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.recent h2 {
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: #e2eafc;
+    text-align: left;
+    padding: 15px;
+}
+
+td {
+    padding: 15px;
+    border-bottom: 1px solid #dce2ed;
+}
+
+tr:hover {
+    background-color: #f1f5ff;
+}
+
+
+/* Footer */
+
+footer {
+    background-color: #192f50;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+footer h2 {
+    margin-bottom: 10px;
+}
+
+footer p {
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+
+    .bank-card {
+        width: 100%;
+    }
+
+    .buttons {
+        flex-direction: column;
+    }
+
+    .buttons button {
+        width: 100%;
+    }
+
+    .details-box {
+        flex-direction: column;
+    }
+
+    .recent {
+        overflow-x: auto;
+    }
+
+}
